@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI YouTube Notes Generator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>🎥 AI YouTube Notes Generator</h1>
+
+    <form method="POST">
+        <input type="text" name="url" placeholder="Enter YouTube URL" required>
+        <button type="submit">Generate Notes</button>
+    </form>
+
+    {% if summary %}
+    <div class="result">
+        <h2>Generated Notes</h2>
+        <pre>{{ summary }}</pre>
+    </div>
+    {% endif %}
+</div>
+
+</body>
+</html>
